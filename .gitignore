@@ -13,6 +13,9 @@ data/
 external/RAFT/data/
 external/InterpoNet/data/
 
+# Large Unity replay packages live in vision-unity-showcase StreamingAssets
+tools/realsense/export/samples/
+
 # Temporary / backup
 backup/
 share_memory/
