@@ -12,6 +12,12 @@ This project extends the original **DeGraF-Flow** framework (Stephenson et al., 
 
 A RealSense conveyor prototype lives under `tools/realsense/`: Mac live status uses CPU Farneback; offline scene flow uses the TensorRT path on GPU. Both share the same three-panel IDLE/MOVING UI. See `tools/realsense/README_LIVE_MAC.md`.
 
+### Unity viewer
+
+Exported alarm point clouds are replayed in 3D in [vision-unity-showcase](https://github.com/Richer211/vision-unity-showcase) (`DegrafAlarmCloud` scene): per-pair RealSense clouds with the IDLE/MOVING status, and a scene-flow overlay that draws each moving point's displacement on the belt.
+
+![Degraf alarm cloud in Unity](https://raw.githubusercontent.com/Richer211/vision-unity-showcase/main/docs/media/degraf_alarm_cloud.gif)
+
 ---
 
 ## Project Structure
